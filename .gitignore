@@ -1,0 +1,15 @@
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# Local notes / drafts
+linkedinexRead.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
